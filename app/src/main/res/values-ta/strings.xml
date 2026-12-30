@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">ஆப் இன்சைட்</string>
+    <string name="offline_badge">100% ஆஃப்லைன் • விளம்பரம் இல்லை</string>
+    <string name="permission_title">பயன்பாட்டு அனுமதி தேவை</string>
+    <string name="permission_desc">எந்த ஆப் அதிகம் பயன்படுத்தப்படுகிறது, பயன்படுத்தப்படாத ஆப்ஸ் மற்றும் டேட்டா பயன்பாட்டைக் காட்ட Usage Access அனுமதியை வழங்கவும். எந்தத் தகவலும் வெளியே செல்லாது.</string>
+    <string name="grant_permission">Usage Access அமைப்பைத் திற</string>
+    <string name="refresh">புதுப்பி</string>
+    <string name="total_apps">மொத்த ஆப்ஸ்</string>
+    <string name="user_system_fmt">பயனர்: %1$d • சிஸ்டம்: %2$d</string>
+    <string name="most_used">அதிகம்</string>
+    <string name="rarely_used">அரிதானவை</string>
+    <string name="unused_apps">பயன்படுத்தாதவை</string>
+    <string name="high_data">அதிக டேட்டா</string>
+    <string name="low_data">குறைந்த டேட்டா</string>
+    <string name="all_apps">அனைத்தும்</string>
+    <string name="total_data">மொத்த டேட்டா</string>
+    <string name="search_hint">ஆப்ஸை தேடவும்…</string>
+    <string name="range_today">இன்று</string>
+    <string name="range_7d">7 நாட்கள்</string>
+    <string name="range_30d">30 நாட்கள்</string>
+    <string name="filter_user_only">பயனர் ஆப்ஸ் மட்டும்</string>
+    <string name="filter_include_system">சிஸ்டம் ஆப்ஸும் சேர்க்க</string>
+    <string name="never_used">இந்த காலத்தில் பயன்படுத்தவில்லை</string>
+    <string name="no_apps_found">இந்த பிரிவில் ஆப்ஸ் இல்லை.</string>
+    <string name="data_wifi_mobile_fmt">Wi-Fi: %1$s • Mobile: %2$s</string>
+    <string name="data_unavailable_note">சில போன்களில் மொபைல்/Wi-Fi டேட்டா விவரம் Android பதிப்பைப் பொறுத்து மாறுபடும்.</string>
+</resources>

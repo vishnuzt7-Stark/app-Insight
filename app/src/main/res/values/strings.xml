@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">App Insight</string>
+    <string name="offline_badge">100% Offline • Zero Ads</string>
+    <string name="permission_title">Usage Access Required</string>
+    <string name="permission_desc">To measure screen time, unused apps, and per-app Wi-Fi/Mobile data usage, grant Usage Access in Android Settings. Your data never leaves this phone.</string>
+    <string name="grant_permission">Open Usage Access Settings</string>
+    <string name="refresh">Refresh</string>
+    <string name="total_apps">Total Apps</string>
+    <string name="user_system_fmt">User: %1$d • System: %2$d</string>
+    <string name="most_used">Most Used</string>
+    <string name="rarely_used">Rarely Used</string>
+    <string name="unused_apps">Unused</string>
+    <string name="high_data">High Data</string>
+    <string name="low_data">Low Data</string>
+    <string name="all_apps">All</string>
+    <string name="total_data">Total Data</string>
+    <string name="search_hint">Search apps…</string>
+    <string name="range_today">Today</string>
+    <string name="range_7d">7 Days</string>
+    <string name="range_30d">30 Days</string>
+    <string name="filter_user_only">User Apps Only</string>
+    <string name="filter_include_system">Include System Apps</string>
+    <string name="never_used">Never used in range</string>
+    <string name="no_apps_found">No apps match this category.</string>
+    <string name="data_wifi_mobile_fmt">Wi-Fi: %1$s • Mobile: %2$s</string>
+    <string name="data_unavailable_note">Per-app mobile/Wi-Fi data depends on device Android version &amp; OEM permissions.</string>
+</resources>
